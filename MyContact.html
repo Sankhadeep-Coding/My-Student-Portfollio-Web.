@@ -1,0 +1,85 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Contact</title>
+  <!-- Link to Bootstrap CSS CDN -->
+<link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+ <!-- Cool Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-info shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand font-weight-bold" href="#">My Contact</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item active">
+            <a class="nav-link font-weight-bold" href="Index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Aboutme.html">About Me</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="MySkills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="MyProjects.html">My Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="MyContact.html">My Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="py-5 bg-Secondary border-top">
+  <div class="container">
+    <h2 class="font-weight-bold text-center text-info mb-4">Contact Me</h2>
+    
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6">
+        <form>
+          <!-- Name Input -->
+          <div class="form-group">
+            <label for="name" class="font-weight-bold text-info">Your Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+          </div>
+
+          <!-- Phone Number Input -->
+          <div class="form-group">
+            <label for="phone number" class="font-weight-bold text-info">Your Phone Number</label>
+            <input type="phone number" class="form-control" id="PhoneNumber" placeholder="Enter your Phone Number" required>
+          </div>
+
+
+          <!-- Email Input -->
+          <div class="form-group">
+            <label for="email" class="font-weight-bold text-info">Your Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+
+          <!-- Message Input -->
+          <div class="form-group">
+            <label for="message" class="font-weight-bold text-info">Message</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn btn-info btn-block font-weight-bold">
+            Submit
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<p class="text-left bg-success">My Phone Number : 91+ ###########</p>
+</body>
+</html>
